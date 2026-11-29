@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" width="100%" alt="허태혁, 학생. 2026년 11월 22일 23시 46분부터 24일 22시 13분까지 46시간 27분 동안 올린 논문 16편, 앱 2개, 커밋 74개를 영상 편집 타임라인처럼 펼친 그림. V3 트랙은 HJTK 릴리스 1.0부터 3.6까지, V2는 KoreanVoice, V1은 논문, A1은 커밋 하나하나이고 그중 무언가를 고친 커밋 27개가 주황색이다.">
+  <img src="assets/timeline-light.svg" width="100%" alt="허태혁, 학생. 2026년 11월 22일 23시 46분부터 24일 22시 13분까지 46시간 27분 동안 올린 논문과 앱, 커밋 74개를 영상 편집 타임라인처럼 펼친 그림. V3 트랙은 HJTK 릴리스 1.0부터 3.6까지, V2는 KoreanVoice, V1은 논문(이 46시간에 열여섯 편, 지금은 열일곱 편), A1은 커밋 하나하나이고 그중 무언가를 고친 커밋 27개가 주황색이다.">
 </picture>
 
 학생입니다.
@@ -14,11 +14,11 @@
 <a href="https://github.com/heok0308hth-glitch/Research_paper">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/papers-dark.svg">
-    <img src="assets/papers-light.svg" width="100%" alt="Research_paper: 논문 16편의 쪽수 막대와 논문별 고친 커밋 수. 모두 239쪽, 그림 109장.">
+    <img src="assets/papers-light.svg" width="100%" alt="Research_paper: 단독 저자 논문 17편 가운데 16편까지의 쪽수 막대와 논문별 고친 커밋 수. 막대 열여섯 편이 모두 239쪽, 그림 109장이고, 그 뒤에 올린 17번 논문 26쪽은 그림에 없다.">
   </picture>
 </a>
 
-**[Research_paper](https://github.com/heok0308hth-glitch/Research_paper)** · 단독 저자 논문 16편. 그래프 연소, 램지 하한 R(5,24) ≥ 565, 거짓말이 섞인 탐색, 일반화 콜라츠, 다중 에이전트 검증, 오더북 상전이까지. 논문마다 PDF와 원고가 있고, 램지 논문에는 직접 다시 돌려 볼 수 있는 인증서가 붙어 있습니다.
+**[Research_paper](https://github.com/heok0308hth-glitch/Research_paper)** · 단독 저자 논문 17편, 모두 265쪽, 그림 112장. 그래프 연소, 램지 하한 R(5,24) ≥ 565, 거짓말이 섞인 탐색, 일반화 콜라츠, 다중 에이전트 검증, 오더북 상전이, 정밀도 예산이 걸린 다항 반복까지. 논문마다 PDF와 원고가 있고, 램지 논문에는 직접 다시 돌려 볼 수 있는 인증서가 붙어 있습니다.
 
 <br>
 
